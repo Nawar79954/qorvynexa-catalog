@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T19:34:26Z",
+  "updatedAt": "2026-12-15T01:45:47Z",
   "automaticPrices": [
     {
       "serviceId": "disney-plus",
@@ -9,7 +9,7 @@
       "currency": "EUR",
       "amount": 6.99,
       "sourceUrl": "https://www.disneyplus.com/en-nl",
-      "updatedAt": "2026-12-07T19:34:26Z"
+      "updatedAt": "2026-12-15T01:45:47Z"
     },
     {
       "serviceId": "disney-plus",
@@ -18,7 +18,7 @@
       "currency": "EUR",
       "amount": 15.99,
       "sourceUrl": "https://www.disneyplus.com/en-nl",
-      "updatedAt": "2026-12-07T19:34:26Z"
+      "updatedAt": "2026-12-15T01:45:47Z"
     }
   ],
   "manualOverrides": [],
